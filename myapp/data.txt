@@ -1,0 +1,35 @@
+NAME_0	NAME_1	KODE	Komoditas_A	Klaster_A	Komoditas_B	Klaster_B
+Indonesia	Bangka Belitung	19	67	orange	21	yellow
+Indonesia	Gorontalo	75	44	orange	456	green
+Indonesia	Riau	14	67	orange	3235	purple
+Indonesia	Jakarta Raya	31	32	orange	12	yellow
+Indonesia	Kepulauan Riau	21	9	yellow	4	pink
+Indonesia	Sulawesi Selatan	73	64	orange	2345	purple
+Indonesia	Sumatera Selatan	16	3	yellow	234	green
+Indonesia	Kalimantan Barat	61	4	yellow	355	green
+Indonesia	Aceh	11	5	yellow	13	yellow
+Indonesia	Bengkulu	17	46	orange	3	pink
+Indonesia	Lampung	18	78	orange	563	green
+Indonesia	Jawa Tengah	33	124	red	634	green
+Indonesia	Nusa Tenggara Barat	52	124	red	534	green
+Indonesia	Sumatera Utara	12	3	yellow	556	green
+Indonesia	Jambi	15	43	orange	2312	purple
+Indonesia	Banten	36	45	orange	5	pink
+Indonesia	Jawa Timur	35	66	orange	345	green
+Indonesia	Yogyakarta	34	32	orange	623	green
+Indonesia	Kalimantan Selatan	63	13	orange	566	green
+Indonesia	Sulawesi Utara	71	67	orange	432	green
+Indonesia	Kalimantan Utara	65	90	orange	622	green
+Indonesia	Sulawesi Barat	76	63	orange	1	pink
+Indonesia	Maluku Utara	82	212	red	5	pink
+Indonesia	Kalimantan Tengah	62	12	orange	5	pink
+Indonesia	Nusa Tenggara Timur	53	356	red	6	pink
+Indonesia	Papua Barat	92	45	orange	6	pink
+Indonesia	Jawa Barat	32	66	orange	7	pink
+Indonesia	Sulawesi Tenggara	74	64	orange	2246	purple
+Indonesia	Sumatera Barat	13	55	orange	2	pink
+Indonesia	Papua	91	35	orange	23	yellow
+Indonesia	Kalimantan Timur	64	76	orange	335	green
+Indonesia	Maluku	81	233	red	523	green
+Indonesia	Bali	51	24	orange	1135	purple
+Indonesia	Sulawesi Tengah	72	6	yellow	23	yellow
